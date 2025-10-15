@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en-ca">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>S1Shots Photography — Project 2</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#F4EFEA;
+      --ink:#1A1A1A;
+      --accent:#98623C;
+      --muted:#CAB9AC;
+      --white:#FFFFFF;
+    }
+
+    html{scroll-behavior:smooth}
+
+    body{
+      font-family:'Nunito',sans-serif;
+      font-size:1.05rem;
+      line-height:1.6;
+      margin:0;
+      color:var(--ink);
+      background:var(--bg);
+    }
+
+    header{
+      text-align:center;
+      padding:28px 16px 12px;
+    }
+    header img.logo{width:210px;border-radius:10px}
+    header h1{margin:.35rem 0 0;font-size:2rem;letter-spacing:.5px}
+    header p.tag{margin:.25rem 0 0;color:#333}
+
+    .navwrap{position:sticky;top:0;z-index:50;background:linear-gradient(180deg,var(--white),#ffffffee)}
+    nav ul{list-style:none;display:flex;gap:22px;justify-content:center;align-items:center;margin:0;padding:12px 10px;border-top:1px solid #eee;border-bottom:1px solid #eee}
+    nav a{color:var(--ink);text-decoration:none;font-weight:700}
+    nav a:hover{text-decoration:underline}
+
+    section{padding:48px 20px;max-width:980px;margin:0 auto 18px;background:#ffffffb3;border-radius:12px}
+    section h2{margin:0 0 14px;font-size:1.5rem}
+    section p{margin:0 0 12px}
+
+    #hero img{width:100%;max-width:900px;border-radius:14px;display:block;margin:0 auto}
+
+    .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:16px}
+    .feature{background:var(--white);border:1px solid #eee;border-radius:12px;padding:16px}
+    .feature h3{margin:0 0 6px;font-size:1.1rem}
+
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+    .gallery figure{margin:0;background:var(--white);border-radius:12px;overflow:hidden;border:1px solid #eee}
+    .gallery img,.gallery video{display:block;width:100%;height:auto}
+    .gallery figcaption{padding:10px 12px;font-size:.95rem;color:#333;background:linear-gradient(180deg,#fff,#fff9)}
+
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+    .card{background:var(--white);border:1px solid #eee;border-radius:12px;padding:16px}
+    .card h3{margin:0 0 8px}
+    .card ul{padding-left:18px;margin:0}
+    .card li{margin:8px 0}
+
+    details{background:var(--white);border:1px solid #eee;border-radius:10px;padding:12px;margin:10px 0}
+    summary{font-weight:700;cursor:pointer}
+
+    form{display:grid;gap:14px;max-width:540px;margin:0 auto;text-align:left}
+    label{font-weight:600}
+    input,textarea{padding:10px;border:1px solid #555;border-radius:8px;font-family:'Nunito',sans-serif;font-size:1rem}
+    button{padding:12px;border:none;border-radius:10px;background:var(--ink);color:var(--white);font-size:1rem;font-weight:700;cursor:pointer}
+    button:hover{background:#333}
+
+    footer{background:var(--ink);color:var(--white);margin-top:40px;padding:24px 16px}
+    footer .footnav{display:flex;gap:16px;flex-wrap:wrap;justify-content:center}
+    footer a{color:#fff;text-decoration:none}
+    footer a:hover{text-decoration:underline}
+  </style>
+</head>
+<body>
+  <header>
+    <img class="logo" src="images/Logo.jpg" alt="S1Shots logo (black and beige)">
+    <h1>S1Shots Photography</h1>
+    <p class="tag">Capturing raw beauty and quiet confidence through every shot.</p>
+  </header>
+
+  <div class="navwrap" role="navigation" aria-label="Primary">
+    <nav>
+      <ul>
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#faqs">FAQs</a></li>
+        <li><a href="#credits">Credits</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <main id="main">
+    <section id="hero" aria-labelledby="hero-title">
+      <h2 id="hero-title" class="visually-hidden" style="position:absolute;left:-9999px">Hero image</h2>
+      <img src="images/mia.jpg" alt="Editorial portrait from a recent S1Shots session">
+    </section>
+
+    <section id="overview">
+      <h2>Overview</h2>
+      <p><strong>S1SHOTS</strong> is a photography brand focused on branding campaigns, portraiture, and small events. This site presents the offering, showcases sample work, and provides a simple way to inquire about bookings.</p>
+    </section>
+
+    <section id="features">
+      <h2>Features</h2>
+      <div class="features">
+        <div class="feature">
+          <h3>Brand Photography</h3>
+          <p>Skincare, clothing, and campaign visuals that align with your brand story.</p>
+        </div>
+        <div class="feature">
+          <h3>One-on-One Portraits</h3>
+          <p>Intimate sessions that highlight personality and style.</p>
+        </div>
+        <div class="feature">
+          <h3>Indoor & Outdoor Sessions</h3>
+          <p>Creative studio setups or natural-light locations based on your needs.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" aria-labelledby="gallery-title">
+      <h2 id="gallery-title">Picture & Video Gallery</h2>
+      <div class="gallery">
+        <figure>
+          <img src="images/arie.jpg" alt="One-on-one model portrait with editorial focus">
+          <figcaption>one on one model portrait- editorial focus</figcaption>
+        </figure>
+        <figure>
+          <img src="images/water.JPEG" alt="Outdoor portrait near water with product emphasis">
+          <figcaption>clothing brand portrait- product focus</figcaption>
+        </figure>
+        <figure>
+          <video controls preload="metadata" poster="images/arie.jpg">
+            <source src="videos/S1shotsvideo.mp4" type="video/mp4" />
+          </video>
+          <figcaption>Travel footage — Portugal, Lisboa</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <h2>Pricing</h2>
+      <div class="cards">
+        <article class="card" aria-labelledby="golden-title">
+          <h3 id="golden-title">Golden Package — $150</h3>
+          <ul>
+            <li>$37.50 deposit (25%) due 24 hours in advance.</li>
+            <li>Up to 80 photos captured.</li>
+            <li>10 professionally edited images (color enhancement, blemish removal, expert retouching).</li>
+            <li>1.5–2 hour session.</li>
+            <li>Delivery within 7 business days.</li>
+            <li><em>Additional edits/extended time available at extra cost.</em></li>
+          </ul>
+        </article>
+        <article class="card" aria-labelledby="silver-title">
+          <h3 id="silver-title">Silver Package — $85</h3>
+          <ul>
+            <li>$21.25 deposit (25%) due 24 hours in advance.</li>
+            <li>Up to 40 photos captured.</li>
+            <li>5 professionally edited images.</li>
+            <li>45-minute session.</li>
+            <li>Delivery within 10–14 business days.</li>
+            <li><em>Additional edits/extended time available at extra cost.</em></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="faqs">
+      <h2>FAQs</h2>
+      <details>
+        <summary>How do I book a session?</summary>
+        <p>Use the contact form below with your preferred date(s); I’ll reply with availability and a brief questionnaire.</p>
+      </details>
+      <details>
+        <summary>Do you travel for shoots?</summary>
+        <p>I'm based in Ottawa and can travel within Ontario and Quebec. Travel fees apply depending on distance and location.</p>
+      </details>
+      <details>
+        <summary>What about rescheduling and deposits?</summary>
+        <p>Deposits are non-refundable but transferable once with 24-hour notice.</p>
+      </details>
+    </section>
+
+    <section id="credits">
+      <h2>Credits</h2>
+      <ul>
+        <li>Photography: © 2025 S1Shots (all images unless otherwise credited).</li>
+        <li>Video: © 2025 S1Shots (<code>videos/S1shotsvideo.mp4</code>).</li>
+        <li>Typeface: <a href="https://fonts.google.com/specimen/Nunito" target="_blank" rel="noopener">Nunito</a> via Google Fonts.</li>
+        <li>Hosting: GitHub Pages.</li>
+        <li>Design palette: custom neutral scheme (black, beige, warm brown).</li>
+      </ul>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <form action="#" method="post">
+        <label for="first-name">First Name</label>
+        <input type="text" id="first-name" name="first-name" required>
+
+        <label for="last-name">Last Name</label>
+        <input type="text" id="last-name" name="last-name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="message">Your Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+      <p style="text-align:center;margin-top:12px">or reach out directly:
+        <br>📞 613-981-0325 · 📧 <a href="mailto:h1dshahdd@gmail.com">h1dshahdd@gmail.com</a> · 📷 <a href="https://instagram.com/s1shots" target="_blank" rel="noopener">@s1shots</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year">2025</span> S1Shots. All rights reserved.</p>
+    <nav aria-label="Footer" class="footnav">
+      <a href="#overview">Overview</a>
+      <a href="#features">Features</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faqs">FAQs</a>
+      <a href="#credits">Credits</a>
+      <a href="#contact">Contact</a>
+      <a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'})">Back to top ↑</a>
+    </nav>
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  </footer>
+</body>
+</html>
